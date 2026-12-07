@@ -6,6 +6,8 @@
 
 This page shows you how to draft shift notes quickly without typing everything from scratch, while following the most important rule: **never include information that could identify a real patient.**
 
+Take it one line at a time. The worked example below is completely made up, so feel free to copy the structure and adapt it to your own shift.
+
 ---
 
 ## The privacy rule (read first)

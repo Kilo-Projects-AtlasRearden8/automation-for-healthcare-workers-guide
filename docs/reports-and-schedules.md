@@ -6,6 +6,8 @@
 
 This page shows you how to write two common after-shift tasks faster: (1) an end-of-shift summary for the charge nurse, and (2) a schedule-change message to your unit coordinator or charge nurse. Both use de-identified details and ready-made templates.
 
+The goal is to get these done in a few minutes so you can head home (or rest) sooner.
+
 ---
 
 ## End-of-shift summary template

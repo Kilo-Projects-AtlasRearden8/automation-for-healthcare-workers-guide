@@ -6,6 +6,8 @@
 
 This manual shows you how to set up free, private tools on your own phone or home computer so you can draft de-identified shift notes, write report summaries, and send schedule messages faster — without typing everything from scratch after every shift.
 
+You don't need to be technical, and you don't need to have used AI tools before. If you can download an app from an app store, you can do this setup. Take it one step at a time, and practice at home first so you're not trying anything new during a busy shift.
+
 Everything in this guide uses free tools you control. Nothing sends patient information to the cloud.
 
 ---

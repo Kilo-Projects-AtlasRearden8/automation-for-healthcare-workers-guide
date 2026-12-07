@@ -1,18 +1,34 @@
 # Automating Shift Paperwork for Nurses & Aides
 
-A beginner manual for de-identified note drafting, end-of-shift summaries, and schedule messages — built for staff nurses, LPNs, and nursing assistants who currently write everything by hand after their shifts.
+A beginner-friendly manual for de-identified shift note drafting, end-of-shift summaries, and schedule messages — built for staff nurses, LPNs, and nursing assistants who currently write everything by hand after their shifts.
 
 Published by **Asdale Dynamics, LLC** — beginner-friendly AI education, books, and practical tools. Education only — not medical advice.
 
 ---
 
+## Who this is for
+
+You're a nurse, LPN, or nursing aide, and after every shift you still have paperwork to finish: progress notes, a summary for the charge nurse, maybe a text to your unit coordinator about the schedule. Today you write it all by hand, often on your own time, and it eats into the rest you deserve after a long shift.
+
+This guide is for anyone who isn't technical and has never used AI tools. If you can download an app from an app store, you can follow these steps. No credit card, no paid subscription, no prior experience needed.
+
+---
+
 ## What this is
 
-This manual shows healthcare workers how to set up free, private tools on their own phone or home computer so they can draft de-identified shift notes, write report summaries, and send schedule messages faster — without typing everything from scratch after every shift.
+This manual walks you through setting up free, private tools on your own phone or home computer so you can draft de-identified shift notes, write report summaries, and send schedule messages faster — without typing everything from scratch after every shift.
 
 **Privacy rule: no patient names.** Never type a patient's real name, date of birth, room number, or any detail that could identify a real patient into any notes app or AI tool.
 
-Everything here is education only. It does not replace your employer's documentation, privacy, or scheduling policies.
+Everything here is education only. It does not replace your employer's documentation, privacy, or scheduling policies. When in doubt, follow your facility's rules.
+
+---
+
+## Where AI fits in
+
+Asdale Dynamics, LLC is founded by Dylan Asdale, a registered nurse turned AI author. His book *The Massive AI Manual* and his hub site at dylanasdale.github.io explain AI "like a friend would": plain English, step by step, never condescending.
+
+This guide follows that same spirit. It isn't about replacing your clinical judgment with AI. It's about giving you practical, privacy-first tools — many of them local and offline — so you can spend less time on paperwork and more time resting. The same local-first, privacy-first thinking applies whether you're using a simple notes app or exploring local AI later on.
 
 ---
 
@@ -30,7 +46,7 @@ Everything here is education only. It does not replace your employer's documenta
 
 ## Usage
 
-Open the manual offline in any web browser:
+Open the manual offline in any web browser — nothing to install, no server, no internet needed:
 
 ```bash
 # From this folder, open the HTML site
@@ -59,7 +75,7 @@ cat docs/setup.md
 
 ### No install needed
 
-The `site/` folder is plain HTML. No build step, no server, no internet connection required after you copy the folder to your device.
+The `site/` folder is plain HTML. Copy it to a phone, tablet, or break-room computer and open it in any browser. No build step, no account, no internet connection required.
 
 ---
 
